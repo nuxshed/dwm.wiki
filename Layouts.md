@@ -1,7 +1,7 @@
 # Layouts
 
 - Default Tile
-- MOnocle
+- Monocle
 - Floating
 - Spiral
 - Dwindle
