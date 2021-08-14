@@ -1,9 +1,7 @@
-# Scratchpads
-
-![scratchpads.gif](features/scratchpads/scratchpad.gif)
-
 The idea of scratchpads in general is that they allow you to launch and hide windows using simple keybindings.
 Scratchpads can complement your workflow in the most delightful ways.
+
+![scratchpads.gif](features/scratchpads/scratchpad.gif)
 
 ## Features
 
