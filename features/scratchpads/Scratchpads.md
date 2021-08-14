@@ -1,3 +1,3 @@
 # Scratchpads
 
-<img src="scratchpad.gif">
+![scratchpads.gif](features/scratchpads/scratchpads.gif)
