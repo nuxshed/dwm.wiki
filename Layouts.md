@@ -1,15 +1,15 @@
 # Layouts
 
-- ## Default Tile
+- ### Default Tile
 ![tile.png](layouts/tile.png)
 <br>
-- ## Monocle
+- ### Monocle
 ![monocle.png](layouts/monocle.png)
 <br>
-- ## Floating
+- ### Floating
 ![floating.png](layouts/floating.png)
 <br>
-- ## Spiral
+- ### Spiral
 ![spiral.png](layouts/spiral.png)
 <br>
 - Dwindle
