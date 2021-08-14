@@ -1,2 +1,3 @@
+- [Installation](Installation)
 - [Features](Features)
 - [Layouts](Layouts)
