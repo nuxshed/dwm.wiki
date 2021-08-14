@@ -6,8 +6,8 @@
 - Spiral
 - Dwindle
 - Deck
-- BottomStack
-- BottomStackHoriz
+- Bottomstack
+- Bottomstackhoriz
 - Grid
-- CenteredMaster
-- CenteredFloatingMaster
+- Centeredmaster
+- Centeredfloatingmaster
