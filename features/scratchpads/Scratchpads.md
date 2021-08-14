@@ -1,3 +1,3 @@
 # Scratchpads
 
-![scratchpads.gif](features/scratchpads/scratchpads.gif)
+![scratchpads.gif](features/scratchpads/scratchpad.gif)
