@@ -1,1 +1,1 @@
-I (try to) document the features and functions included in this build.
+I (try to) document the features included in this build.
