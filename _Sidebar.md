@@ -1,4 +1,5 @@
 - [Installation](Installation)
 - [Features](Features)
    - [Scratchpads](Scratchpads)
+   - [floatpos](floatpos)
 - [Layouts](Layouts)
