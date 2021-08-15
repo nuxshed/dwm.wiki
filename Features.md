@@ -2,7 +2,8 @@
 
 - Bar
 - Gaps
-- Scratchpads
+- [Scratchpads](Scratchpads)
+- [floatpos](floatpos)
 - Window Swallowing
 - AttachAsideAndBelow
 - Cfacts
@@ -10,4 +11,4 @@
 - dragmfacts
 - Fullscreen
 - placemouse
-- placemouse
+- placedir
