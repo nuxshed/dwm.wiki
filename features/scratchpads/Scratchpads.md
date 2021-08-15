@@ -18,3 +18,9 @@ Scratchpads can complement your workflow in the most delightful ways.
 ## Defining Scratchpads
 
 _TODO_
+
+<br>
+
+#### Patch:
+
+[renamedscratchpads](https://github.com/bakkeby/patches/wiki/renamedscratchpads) from bakkeby
