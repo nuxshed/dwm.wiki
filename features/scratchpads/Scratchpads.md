@@ -23,4 +23,4 @@ _TODO_
 
 #### Patch:
 
-[renamedscratchpads](https://github.com/bakkeby/patches/wiki/renamedscratchpads) from bakkeby
+[renamedscratchpads](https://github.com/bakkeby/patches/wiki/renamedscratchpads) from [bakkeby](https://github.com/bakkeby)
