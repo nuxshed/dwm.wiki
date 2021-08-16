@@ -16,7 +16,7 @@ This build of dwm implements inter-process communication through a UNIX socket. 
 <br>
 
 ### IPCCOMMAND Macro Format
-```
+```c
   IPCCOMMAND(  view,           1,                 {ARG_TYPE_UINT}   ),
                ^^^^            ^                  ^^^^^^^^^^^^^^^
             Function     # of Arguments       Array of Argument Types
@@ -24,7 +24,7 @@ This build of dwm implements inter-process communication through a UNIX socket. 
 
 ### Argument Types
 
-```
+```c
 typedef enum ArgType {
   ARG_TYPE_NONE = 0,
   ARG_TYPE_UINT = 1,
