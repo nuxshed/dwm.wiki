@@ -8,8 +8,32 @@ This build of dwm implements inter-process communication through a UNIX socket. 
 - Get the properties of a specific dwm client: `get_dwm_client <client_id>`
 - Subscribe to an event: `subscribe [events]`
 
-## `dwmc`
+<br>
+
+### `dwmc`
 `dwmc` is the cli program that supports all of the IPC Messages listed above.
+
+<br>
+
+### IPCCOMMAND Macro Format
+```
+  IPCCOMMAND(  view,           1,                 {ARG_TYPE_UINT}   ),
+               ^^^^            ^                  ^^^^^^^^^^^^^^^
+            Function     # of Arguments       Array of Argument Types
+```
+
+### Argument Types
+
+```
+typedef enum ArgType {
+  ARG_TYPE_NONE = 0,
+  ARG_TYPE_UINT = 1,
+  ARG_TYPE_SINT = 2,
+  ARG_TYPE_FLOAT = 3,
+  ARG_TYPE_PTR = 4,
+  ARG_TYPE_STR = 5
+} ArgType;
+```
 
 <br>
 
