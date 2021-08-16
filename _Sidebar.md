@@ -3,4 +3,5 @@
 - [Features](Features)
    - [Scratchpads](Scratchpads)
    - [floatpos](floatpos)
+- [IPC](IPC)
 - [Layouts](Layouts)
