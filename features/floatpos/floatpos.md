@@ -9,4 +9,4 @@ the `floatpos` function can be used to control the size and position of floating
 - position floating windows in a grid-like fashion.
 
 #### Patch:
-[floatpos](https://github.com/bakkeby/patches/wiki/floatpos) from bakkeby
+[floatpos](https://github.com/bakkeby/patches/wiki/floatpos) from [bakkeby](https://github.com/bakkeby)
