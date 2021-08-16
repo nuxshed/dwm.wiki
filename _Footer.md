@@ -1,1 +1,1 @@
-[Home}(Home) | [Features](Features) | [Layouts](Layouts)
+[Home](Home) | [Features](Features) | [Layouts](Layouts)
