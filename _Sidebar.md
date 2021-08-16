@@ -1,3 +1,4 @@
+- [Home](Home)
 - [Installation](Installation)
 - [Features](Features)
    - [Scratchpads](Scratchpads)
