@@ -1,4 +1,4 @@
-the `floatpos` function can be used to control the size and position of floating windows.
+the `floatpos` function can be used to control the size and position of floating windows with keybindings or `dwmc`
 
 ![floatpos.gif](features/floatpos/floatpos.gif)
 
