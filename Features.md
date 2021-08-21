@@ -2,11 +2,11 @@
 - Gaps
 - [Scratchpads](Scratchpads)
 - [floatpos](floatpos)
-- Window Swallowing
-- AttachX
-- Cfacts
+- window swallowing
+- attachx
+- cfacts
 - dragcfacts
 - dragmfacts
-- Fullscreen
+- fullscreen
 - placemouse
 - placedir
