@@ -3,6 +3,6 @@
 - [Features](Features)
    - [Scratchpads](Scratchpads)
    - [floatpos](floatpos)
-   - [attachx](attachx)
+   - [Attach](Attach)
 - [IPC](IPC)
 - [Layouts](Layouts)
