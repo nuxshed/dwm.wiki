@@ -1,5 +1,3 @@
-# Features
-
 - Bar
 - Gaps
 - [Scratchpads](Scratchpads)
