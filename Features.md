@@ -3,7 +3,7 @@
 - [Scratchpads](Scratchpads)
 - [floatpos](floatpos)
 - Window Swallowing
-- AttachAsideAndBelow
+- AttachX
 - Cfacts
 - dragcfacts
 - dragmfacts
