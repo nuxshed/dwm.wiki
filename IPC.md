@@ -34,5 +34,5 @@ typedef enum ArgType {
 <br>
 
 #### Patches:
-based on the [dwm-ipc](https://github.com/mihirlad55/dwm-ipc) patch by [Mihir Lad](https://github.com/mihirlad55)
+[dwm-ipc](https://github.com/mihirlad55/dwm-ipc) patch by [Mihir Lad](https://github.com/mihirlad55)
 
