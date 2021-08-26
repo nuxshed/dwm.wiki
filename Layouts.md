@@ -15,7 +15,7 @@
 - Dwindle
 - Deck
 - Bottomstack
-- Bottomstackhoriz
 - Grid
 - Centeredmaster
-- Centeredfloatingmaster
+- CenteredFloatingMaster
+- Tatami
