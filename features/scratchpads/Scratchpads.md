@@ -1,4 +1,4 @@
-The idea of scratchpads are windows that you can launch and hide using simple keybindings.
+Scratchpads are windows that you can launch and hide using simple keybindings.
 
 ![scratchpads.gif](features/scratchpads/scratchpad.gif)
 
