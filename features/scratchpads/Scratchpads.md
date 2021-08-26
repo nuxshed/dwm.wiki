@@ -1,5 +1,4 @@
-The idea of scratchpads in general is that they allow you to launch and hide windows using simple keybindings.
-Scratchpads can complement your workflow in the most delightful ways.
+The idea of scratchpads are windows that you can launch and hide using simple keybindings.
 
 ![scratchpads.gif](features/scratchpads/scratchpad.gif)
 
