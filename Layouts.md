@@ -1,21 +1,32 @@
-# Layouts
+##### Default Tile
 
-- ### Default Tile
 ![tile.png](layouts/tile.png)
-<br>
-- ### Monocle
+
+##### Monocle
+
 ![monocle.png](layouts/monocle.png)
-<br>
-- ### Floating
+
+##### Floating
+
 ![floating.png](layouts/floating.png)
-<br>
-- ### Spiral
+
+##### Spiral
+
 ![spiral.png](layouts/spiral.png)
-<br>
-- Dwindle
-- Deck
-- Bottomstack
-- Grid
-- Centeredmaster
-- CenteredFloatingMaster
-- Tatami
+
+##### Dwindle
+
+![dwindle.png](layouts/dwindle.png)
+
+##### Bottomstack
+
+![bstack.png](layouts/bstack.png)
+
+##### Grid
+
+![grid.png](layouts/grid.png)
+
+Centeredmaster
+CenteredFloatingMaster
+Tatami
+Deck
