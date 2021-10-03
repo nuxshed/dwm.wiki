@@ -3,7 +3,7 @@
 - [Scratchpads](Scratchpads)
 - [floatpos](floatpos)
 - window swallowing
-- ![Attach](features/Attach.md)
+- [Attach](features/Attach.md)
 - cfacts
 - dragcfacts
 - dragmfacts
