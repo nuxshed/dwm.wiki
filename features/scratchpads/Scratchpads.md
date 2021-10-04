@@ -18,7 +18,19 @@ Scratchpads are windows that you can launch and hide using simple keybindings.
 
 _TODO_
 
-<br>
+### Using floatpos with scratchpads
+
+![floatpos](floatpos) can be used to set a predefined size and position for floating scratchpads
+
+```c
+static const Rule rules[] = {
+	...
+	{.title = "Scratchpad [a]", .isterminal = 1, .isfloating = 1, .floatpos = "50% 50% 50% 65%", .scratchkey = 'a'},
+	{.title = "Scratchpad [s]", .isterminal = 1, .isfloating = 1, .floatpos = "22% 77% 40% 40%", .scratchkey = 's'},
+	{.title = "Scratchpad [d]", .isterminal = 1, .isfloating = 1, .floatpos = "50% 50% 75% 85%", .scratchkey = 'd'},
+	...
+};
+```
 
 #### Patch:
 
