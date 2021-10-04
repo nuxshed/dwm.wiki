@@ -8,5 +8,5 @@
 - dragcfacts
 - dragmfacts
 - fullscreen
-- placemouse
+- [placemouse](placemouse)
 - placedir
