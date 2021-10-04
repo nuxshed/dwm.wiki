@@ -20,7 +20,7 @@ _TODO_
 
 ### Using floatpos with scratchpads
 
-![floatpos](floatpos) can be used to set a predefined size and position for floating scratchpads
+[floatpos](floatpos) can be used to set a predefined size and position for floating scratchpads
 
 ```c
 static const Rule rules[] = {
