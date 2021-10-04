@@ -14,6 +14,8 @@ Scratchpads are windows that you can launch and hide using simple keybindings.
   relative to the aspect ratio of the two monitors
 - toggling multiple scratchpads where windows reside on separate monitors leaves scratchpads in place
 
+<br>
+
 ## Defining Scratchpads
 
 The `SCRATCHKEYS` macro can be used to define scratchpads
@@ -55,7 +57,8 @@ static const Rule rules[] = {
 	{.title = "Scratchpad [d]", .isterminal = 1, .isfloating = 1, .floatpos = "50% 50% 75% 85%", .scratchkey = 'd'},
 	...
 };
-```
+```  
+<br>
 
 #### Patch:
 
