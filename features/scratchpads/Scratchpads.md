@@ -16,7 +16,32 @@ Scratchpads are windows that you can launch and hide using simple keybindings.
 
 ## Defining Scratchpads
 
-_TODO_
+The `SCRATCHKEYS` macro can be used to define scratchpads
+
+```c
+#define SCRATCHKEYS(KEY,CMD) \
+	{ MODKEY,                      KEY,      togglescratch,     {.v = CMD } }, \
+	{ MODKEY|Ctrl,                 KEY,      setscratch,        {.v = CMD } }, \
+	{ MODKEY|Ctrl|Shift,           KEY,      removescratch,     {.v = CMD } }, \
+```
+
+You can set an explicit title to help match for client rules
+
+```c
+static const char *scratchcmd1[] = {"a", "kitty", "--title", "Scratchpad [a]", NULL};
+static const char *scratchcmd2[] = {"s", "kitty", "--title", "Scratchpad [s]", NULL};
+static const char *scratchcmd3[] = {"d", "kitty", "--title", "Scratchpad [d]", NULL};
+```
+
+The `SCRATCHKEYS` macro can be used in `keys[]` as such
+
+```c
+static Key keys[] = {
+	SCRATCHKEYS( XK_a, scratchcmd1)
+	SCRATCHKEYS( XK_s, scratchcmd2)
+	SCRATCHKEYS( XK_d, scratchcmd3)
+};
+```
 
 ### Using floatpos with scratchpads
 
